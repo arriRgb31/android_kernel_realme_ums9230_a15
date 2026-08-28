@@ -1,8 +1,9 @@
 #!/bin/bash
 # Build kernel Image + dtbs untuk Realme C53 (RMX3760) UMS9230 Android 15
 # Mengikuti build.config release realme: gki_defconfig + sprd_gki_sharkl6.fragment
+# Jalankan dari dalam repo ini (script menyesuaikan direktori script).
 set -e
-cd /root/ums9230/kernel
+cd "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 
 export ARCH=arm64
 export SUBARCH=arm64

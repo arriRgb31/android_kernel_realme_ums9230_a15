@@ -54,7 +54,7 @@ include $(srctree)/scripts/Makefile.host
 endif
 
 ifneq ($(dtb-y),)
-include scripts/Makefile.dtbo
+include $(srctree)/scripts/Makefile.dtbo
 endif
 
 # Do not include userprogs rules unless needed.
